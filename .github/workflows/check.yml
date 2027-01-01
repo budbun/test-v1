@@ -1,0 +1,9 @@
+name: check
+on:
+  push:
+    branches: [main, "budbun/**"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
